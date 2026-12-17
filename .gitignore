@@ -8,6 +8,7 @@ src/fpga/output_files/
 src/fpga/db/
 src/fpga/incremental_db/
 quartus-docker.log
+release.zip
 
 # Editor and OS
 .DS_Store

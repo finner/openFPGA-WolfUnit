@@ -46,9 +46,19 @@ with the wide-mode changes in this tree.
   not included here.
 
 ## Installing (players)
-Unzip the release zip onto the root of the SD card, then build the ROM files
-from your own MAME zips as described in `Assets/wolfunit/common/README.txt`
-(a small Python 3 tool is included). **No game ROMs are included.**
+Download [release.zip](https://github.com/finner/openFPGA-WolfUnit/releases/latest/download/release.zip)
+and unzip it onto the root of the SD card. The zip is the core, the platform,
+and the ROM builder. It does not contain game ROMs.
+
+Build each `.rom` from your own files. The instructions, `build_rom.py`, and
+the `.mra` recipes are in `Assets/wolfunit/common/` and
+`Assets/wolfunit/common/rom_builder/` after you unzip:
+
+- Ultimate Mortal Kombat 3 (rev 1.2) from `umk3.zip`
+- Mortal Kombat 3 (rev 2.1) from `mk3.zip`
+- Mortal Kombat Trilogy (USA) from the converted `mk3trlgy.zip`
+
+See `Assets/wolfunit/common/README.txt` for the commands.
 
 ## Building the bitstream (developers)
 1. Quartus Prime Lite 23.1, or 22.1, with Cyclone V device support.

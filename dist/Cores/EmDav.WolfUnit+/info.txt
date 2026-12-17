@@ -8,7 +8,7 @@ Mortal Kombat Trilogy (USA).
 
 Game hardware RTL (TMS34010 board, DCS sound,
 ADSP-2105): Gm0rk's Wolf Unit MiSTer core.
-Pocket port: EmDav.
+Pocket port: EmDav & finn2k1.
 
 License: GPL-3.0-or-later (see LICENSE).
 Source: https://github.com/finner/openFPGA-WolfUnit

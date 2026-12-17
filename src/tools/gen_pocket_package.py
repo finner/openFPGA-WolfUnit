@@ -26,7 +26,8 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.normpath(os.path.join(HERE, '..', '..'))
 
-AUTHOR = 'EmDav'
+AUTHOR = 'EmDav'                 # folder prefix; do not change or saves move
+DISPLAY_AUTHOR = 'EmDav & finn2k1'  # shown by Pocket Sync; 31 characters maximum
 CORE = 'WolfUnit+'
 CORE_DIR = AUTHOR + '.' + CORE
 PLATFORM = 'wolfunit'
@@ -212,7 +213,7 @@ def core_json():
             'platform_ids': [PLATFORM],
             'shortname': CORE,
             'description': 'Midway Wolf Unit arcade. Core by Gm0rk (MiSTer), GPL-3.0',
-            'author': AUTHOR,
+            'author': DISPLAY_AUTHOR,
             'url': URL,
             'version': VERSION,
             'date_release': DATE,
@@ -373,7 +374,7 @@ Rampage World Tour.
 
 Game hardware RTL (TMS34010 board, DCS sound,
 ADSP-2105): Gm0rk's Wolf Unit MiSTer core.
-Pocket port: EmDav.
+Pocket port: EmDav & finn2k1.
 
 License: GPL-3.0-or-later (see LICENSE).
 Source: %s

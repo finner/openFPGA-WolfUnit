@@ -1,0 +1,16 @@
+# Game ROM images. Build these locally; never commit them.
+*.rom
+*.sav
+*.zip
+
+# Quartus build products. The Pocket bitstream is dist/Cores/EmDav.WolfUnit/bitstream.rbf_r.
+src/fpga/output_files/
+src/fpga/db/
+src/fpga/incremental_db/
+quartus-docker.log
+
+# Editor and OS
+.DS_Store
+*.qws
+__pycache__/
+*.pyc

@@ -1,0 +1,40 @@
+{
+    "data": {
+        "magic": "APF_VER_1",
+        "data_slots": [
+            {
+                "name": "Arcade Game",
+                "id": 0,
+                "required": true,
+                "parameters": "0x113",
+                "extensions": [
+                    "json"
+                ],
+                "address": ""
+            },
+            {
+                "name": "Game ROM",
+                "id": 1,
+                "required": true,
+                "parameters": "0x108",
+                "extensions": [
+                    "rom"
+                ],
+                "size_maximum": "0x02A00000",
+                "address": "0x00000000"
+            },
+            {
+                "name": "CMOS",
+                "id": 2,
+                "required": false,
+                "nonvolatile": true,
+                "parameters": "0x22",
+                "extensions": [
+                    "sav"
+                ],
+                "size_maximum": "0x0000C000",
+                "address": "0x40000000"
+            }
+        ]
+    }
+}

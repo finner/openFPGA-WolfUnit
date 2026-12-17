@@ -1,0 +1,50 @@
+{
+    "instance": {
+        "magic": "APF_VER_1",
+        "variant_select": {
+            "id": 0,
+            "select": false
+        },
+        "data_path": "",
+        "data_slots": [
+            {
+                "id": 1,
+                "filename": "mk3.rom"
+            },
+            {
+                "id": 2,
+                "filename": "mk3.sav"
+            }
+        ],
+        "memory_writes": [
+            {
+                "address": "0x10000000",
+                "data": "0x03020100"
+            },
+            {
+                "address": "0x10000004",
+                "data": "0xFFFFFF04"
+            },
+            {
+                "address": "0x10000008",
+                "data": "0x000007CA"
+            },
+            {
+                "address": "0x1000000C",
+                "data": "0x00000000"
+            },
+            {
+                "address": "0x10000010",
+                "data": "0x00000000"
+            },
+            {
+                "address": "0x10000014",
+                "data": "0x0000FD7D"
+            },
+            {
+                "address": "0x10000018",
+                "data": "0x00000000"
+            }
+        ]
+    }
+}

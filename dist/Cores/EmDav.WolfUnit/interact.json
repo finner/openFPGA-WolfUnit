@@ -1,0 +1,71 @@
+{
+    "interact": {
+        "magic": "APF_VER_1",
+        "variables": [
+            {
+                "name": "Reset Game",
+                "id": 1,
+                "type": "action",
+                "enabled": true,
+                "address": "0x20000000",
+                "value": 1,
+                "writeonly": true
+            },
+            {
+                "name": "Service Menu",
+                "id": 2,
+                "type": "check",
+                "enabled": true,
+                "address": "0x20000004",
+                "persist": false,
+                "defaultval": 0,
+                "value": 1,
+                "value_off": 0
+            },
+            {
+                "name": "Service Credit",
+                "id": 3,
+                "type": "action",
+                "enabled": true,
+                "address": "0x20000008",
+                "value": 1,
+                "writeonly": true
+            },
+            {
+                "name": "Screen Shape",
+                "id": 4,
+                "type": "list",
+                "enabled": true,
+                "address": "0x20000010",
+                "persist": true,
+                "defaultval": 0,
+                "options": [
+                    {
+                        "value": 0,
+                        "name": "Arcade 4:3"
+                    },
+                    {
+                        "value": 1,
+                        "name": "Integer 4x5"
+                    },
+                    {
+                        "value": 2,
+                        "name": "Square Pixels"
+                    }
+                ]
+            },
+            {
+                "name": "Pause in Menu",
+                "id": 5,
+                "type": "check",
+                "enabled": true,
+                "address": "0x20000014",
+                "persist": true,
+                "defaultval": 1,
+                "value": 1,
+                "value_off": 0
+            }
+        ],
+        "messages": []
+    }
+}

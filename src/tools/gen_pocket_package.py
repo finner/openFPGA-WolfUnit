@@ -4,13 +4,13 @@
     python3 src/tools/gen_pocket_package.py <out_dir> [--rbf_r path/to/bitstream.rbf_r]
 
 Writes, under <out_dir>:
-  Cores/EmDav.WolfUnit/        core, data, video, audio, input, interact,
+  Cores/EmDav.WolfUnit+/       core, data, video, audio, input, interact,
                                     variants JSON, icon.bin, info.txt, LICENSE
                                     (and bitstream.rbf_r if --rbf_r is given)
   Platforms/wolfunit.json, Platforms/_images/wolfunit.bin
   Assets/wolfunit/common/README.txt (how to build the .rom files)
-  Assets/wolfunit/EmDav.WolfUnit/<game>.json      one instance per game
-  Presets/EmDav.WolfUnit/Input|Interact/wolfunit/EmDav.WolfUnit/<game>.json
+  Assets/wolfunit/EmDav.WolfUnit+/<game>.json     one instance per game
+  Presets/EmDav.WolfUnit+/Input|Interact/wolfunit/EmDav.WolfUnit+/<game>.json
                                     per-game button labels and DIP switches
 
 Everything here is generated: edit this script, not the output. The register
@@ -27,7 +27,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.normpath(os.path.join(HERE, '..', '..'))
 
 AUTHOR = 'EmDav'
-CORE = 'WolfUnit'
+CORE = 'WolfUnit+'
 CORE_DIR = AUTHOR + '.' + CORE
 PLATFORM = 'wolfunit'
 VERSION = '0.1.0'
@@ -75,6 +75,7 @@ DSW_DEFAULT = {G_MK3: 0xFD7D, G_UMK3: 0xFD7D, G_WWF: 0x7FFD, G_OPENICE: 0xEBBE,
 # (instance name = MRA name, setname, game id, MRA config bytes 1-8 = gfx slots, primary)
 GAMES = [
     ('Ultimate Mortal Kombat 3 (rev 1.2)', 'umk3', G_UMK3, '00 01 02 03 FF 04 FF FF', True),
+    ('Ultimate Mortal Kombat 3 Plus (Beta 2)', 'umk3pb2-pocket', G_UMK3, '00 01 02 03 04 05 FF FF', True),
     ('Mortal Kombat Trilogy (USA)', 'mk3trlgy', G_UMK3, '00 01 02 03 04 05 06 07', True),
     ('Ultimate Mortal Kombat 3 (rev 1.1)', 'umk3r11', G_UMK3, '00 01 02 03 FF 04 FF FF', False),
     ('Ultimate Mortal Kombat 3 (rev 1.0)', 'umk3r10', G_UMK3, '00 01 02 03 FF 04 FF FF', False),
@@ -332,6 +333,7 @@ CFG_REGS = {
     'Rampage - World Tour (rev 1.1)': [0x03020100, 0xFFFFFFFF, 0x000007CD, 0x00000000, 0x00000000, 0x0000FBBE, 0x00000035],
     'Rampage - World Tour (rev 1.3)': [0x03020100, 0xFFFFFFFF, 0x000007CD, 0x00000000, 0x00000000, 0x0000FBBE, 0x00000035],
     'Ultimate Mortal Kombat 3 (Plus Beta II, hack)': [0x03020100, 0xFFFF0504, 0x000007CA, 0x00000006, 0x00000000, 0x0000FD7D, 0x00000001],
+    'Ultimate Mortal Kombat 3 Plus (Beta 2)': [0x03020100, 0xFFFF0504, 0x000007CA, 0x00000006, 0x00000000, 0x0000FD7D, 0x00000001],
     'Ultimate Mortal Kombat 3 (rev 1.0)': [0x03020100, 0xFFFF04FF, 0x000007CA, 0x00000002, 0x00000C81, 0x0000FD7D, 0x00000001],
     'Ultimate Mortal Kombat 3 (rev 1.1)': [0x03020100, 0xFFFF04FF, 0x000007CA, 0x00000002, 0x00000C81, 0x0000FD7D, 0x00000001],
     'Ultimate Mortal Kombat 3 (rev 1.2)': [0x03020100, 0xFFFF04FF, 0x000007CA, 0x00000002, 0x00000C81, 0x0000FD7D, 0x00000001],
@@ -414,7 +416,8 @@ graphics 32 MB at 0xA00000.
    e.g.  python3 build_rom.py "Ultimate Mortal Kombat 3 (rev 1.2).mra" umk3.zip -o umk3.rom
 3. Copy the result here under the file name the game's entry expects:
 
-     umk3.rom      Ultimate Mortal Kombat 3 (rev 1.2)
+     umk3.rom           Ultimate Mortal Kombat 3 (rev 1.2)
+     umk3pb2-pocket.rom Ultimate Mortal Kombat 3 Plus (Beta 2), from umk3pb2.zip and umk3.zip
      mk3trlgy.rom  Mortal Kombat Trilogy (USA), from the converted mk3trlgy.zip
      umk3r11.rom   Ultimate Mortal Kombat 3 (rev 1.1)
      umk3r10.rom   Ultimate Mortal Kombat 3 (rev 1.0)
@@ -434,7 +437,7 @@ graphics 32 MB at 0xA00000.
      rmpgwt.rom    Rampage World Tour (rev 1.3)  and rmpgwt11
 
 Saves (the game's CMOS: settings, audits, high scores) are written by the
-Pocket to /Saves/wolfunit/EmDav.WolfUnit/<setname>.sav, 49152 bytes.
+Pocket to /Saves/wolfunit/EmDav.WolfUnit+/<setname>.sav, 49152 bytes.
 A MiSTer .nvm file of this core can be used if its byte order matches (to
 be confirmed on hardware). A .sav of any other size stops the core from
 starting; delete it to start with a fresh CMOS.
@@ -541,7 +544,7 @@ def main(argv):
 
     pdir = os.path.join(out, 'Platforms')
     dump(os.path.join(pdir, PLATFORM + '.json'), {'platform': {
-        'category': 'Arcade', 'name': 'Wolf Unit', 'year': 1994, 'manufacturer': 'Midway'}})
+        'category': 'Arcade', 'name': 'Wolf Unit+', 'year': 1994, 'manufacturer': 'Midway'}})
     plat, plat_img = make_platform_image()
     os.makedirs(os.path.join(pdir, '_images'), exist_ok=True)
     with open(os.path.join(pdir, '_images', PLATFORM + '.bin'), 'wb') as f:

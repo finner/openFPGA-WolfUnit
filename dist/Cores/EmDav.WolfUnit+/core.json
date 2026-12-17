@@ -5,10 +5,10 @@
             "platform_ids": [
                 "wolfunit"
             ],
-            "shortname": "WolfUnit",
-            "description": "Midway Wolf Unit arcade. Core by Gm0rk (MiSTer), GPL-3.0",
+            "shortname": "WolfUnit+",
+            "description": "Wolf Unit+. Pocket port of Gm0rk's Midway Wolf Unit core.",
             "author": "EmDav",
-            "url": "https://github.com/emdavfpga-code/openFPGA-MortalKombat3",
+            "url": "https://github.com/finner/openFPGA-WolfUnit",
             "version": "0.1.0",
             "date_release": "2026-12-04"
         },

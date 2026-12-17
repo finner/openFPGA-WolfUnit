@@ -4,8 +4,8 @@
     python3 src/tools/reverse_rbf.py [input.rbf] [output.rbf_r] [--package <sd_root>]
 
 Defaults: input  src/fpga/output_files/ap_core.rbf
-          output dist/Cores/EmDav.WolfUnit/bitstream.rbf_r
---package <sd_root> also copies the result to <sd_root>/Cores/EmDav.WolfUnit/.
+          output dist/Cores/EmDav.WolfUnit+/bitstream.rbf_r
+--package <sd_root> also copies the result to <sd_root>/Cores/EmDav.WolfUnit+/.
 
 The Pocket loads the bitstream with the bit order of every byte reversed
 (Analogue "Packaging a core"). Prints size and SHA-256 of both files so a
@@ -18,7 +18,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.normpath(os.path.join(HERE, '..', '..'))
-CORE_DIR = 'EmDav.WolfUnit'
+CORE_DIR = 'EmDav.WolfUnit+'
 NAME = 'bitstream.rbf_r'
 
 REV = bytes(int('{:08b}'.format(b)[::-1], 2) for b in range(256))

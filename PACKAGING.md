@@ -1,6 +1,6 @@
 # Packaging the Wolf Unit core for Analogue Pocket
 
-Core `EmDav.WolfUnit`, platform `wolfunit`. The package is generated: edit
+Core `EmDav.WolfUnit+`, platform `wolfunit`. The package is generated: edit
 `src/tools/gen_pocket_package.py`, not the files under `dist/`.
 
 ## Build a release
@@ -10,24 +10,24 @@ Core `EmDav.WolfUnit`, platform `wolfunit`. The package is generated: edit
 2. Regenerate the package and add the bitstream:
 
        python3 src/tools/gen_pocket_package.py dist
-       python3 src/tools/reverse_rbf.py            # ap_core.rbf -> dist/Cores/EmDav.WolfUnit/bitstream.rbf_r
+       python3 src/tools/reverse_rbf.py            # ap_core.rbf -> dist/Cores/EmDav.WolfUnit+/bitstream.rbf_r
        python3 src/tools/validate_pocket_json.py dist
 
    `reverse_rbf.py` prints the SHA-256 of the input and output. If the hash has
    not changed since the last build, that build changed nothing.
 3. Zip the contents of `dist/` (not the folder itself) as
-   `EmDav.WolfUnit_0.1.0_2026-12-04.zip`. Users extract it at the SD-card root.
+   `release.zip`. Users extract it at the SD-card root.
 
 ## SD-card layout
 
-    Cores/EmDav.WolfUnit/      core/data/video/audio/input/interact/variants .json,
+    Cores/EmDav.WolfUnit+/     core/data/video/audio/input/interact/variants .json,
                                     bitstream.rbf_r, icon.bin, info.txt, LICENSE
     Platforms/wolfunit.json, Platforms/_images/wolfunit.bin
     Assets/wolfunit/common/         README.txt; users put <setname>.rom here
-    Assets/wolfunit/EmDav.WolfUnit/<Game name>.json      one instance per game (26)
-    Presets/EmDav.WolfUnit/Interact/wolfunit/EmDav.WolfUnit/<Game name>.json   DIP switches per game
-    Presets/EmDav.WolfUnit/Input/wolfunit/EmDav.WolfUnit/<Game name>.json      button labels per game
-    Saves/wolfunit/EmDav.WolfUnit/<setname>.sav           created by the Pocket (CMOS)
+    Assets/wolfunit/EmDav.WolfUnit+/<Game name>.json      one instance per game
+    Presets/EmDav.WolfUnit+/Interact/wolfunit/EmDav.WolfUnit+/<Game name>.json   DIP switches per game
+    Presets/EmDav.WolfUnit+/Input/wolfunit/EmDav.WolfUnit+/<Game name>.json      button labels per game
+    Saves/wolfunit/EmDav.WolfUnit+/<setname>.sav          created by the Pocket (CMOS)
 
 When you copy files onto the card by hand, delete the five catalog caches in
 `/System/` (`core_viewby_platform.bin`, `corelist_cache.bin`, `cores_cache.bin`,

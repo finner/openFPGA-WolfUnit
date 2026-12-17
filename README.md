@@ -1,6 +1,7 @@
-# Midway Wolf Unit for Analogue Pocket
+# Wolf Unit+ for Analogue Pocket
 
-An openFPGA core for the Analogue Pocket. This is a Pocket port of
+An openFPGA core for the Analogue Pocket. On the Pocket it appears as
+**Wolf Unit+**. This is a Pocket port of
 [Gm0rk's Midway Wolf Unit MiSTer core](https://github.com/Gm0rk/Arcade-Midway-Wolf-Unit_MiSTer).
 The hardware it runs is Midway's Wolf Unit board: a TMS34010 at 50 MHz, the
 DMA blitter, and DCS sound on an ADSP-2105.
@@ -12,9 +13,10 @@ wide ROM layout from
 [strygo's wolfunit-mkt](https://github.com/strygo/wolfunit-mkt) (a fork of
 [blahm1d's Wolf Unit core](https://github.com/blahm1d/MiSTer-cores)).
 
-Packaged games, under Arcade > Mortal Kombat 3:
+Packaged games, under Arcade > Wolf Unit+:
 
 - Ultimate Mortal Kombat 3 (rev 1.2)
+- Ultimate Mortal Kombat 3 Plus (Beta 2)
 - Mortal Kombat 3 (rev 2.1)
 - Mortal Kombat Trilogy (USA), from a `mk3trlgy.zip` you build with the
   Trilogy arcade-backport kit (not included)
@@ -55,6 +57,7 @@ the `.mra` recipes are in `Assets/wolfunit/common/` and
 `Assets/wolfunit/common/rom_builder/` after you unzip:
 
 - Ultimate Mortal Kombat 3 (rev 1.2) from `umk3.zip`
+- Ultimate Mortal Kombat 3 Plus (Beta 2) from `umk3pb2.zip` and `umk3.zip`
 - Mortal Kombat 3 (rev 2.1) from `mk3.zip`
 - Mortal Kombat Trilogy (USA) from the converted `mk3trlgy.zip`
 
@@ -65,7 +68,7 @@ See `Assets/wolfunit/common/README.txt` for the commands.
    The bitstream shipped here was built with 22.1std.2 Lite.
 2. Open `src/fpga/ap_core.qpf`, compile (about 10 minutes).
 3. Reverse the bitstream for the Pocket:
-   `python3 src/tools/reverse_rbf.py src/fpga/output_files/ap_core.rbf dist/Cores/EmDav.WolfUnit/bitstream.rbf_r`
+   `python3 src/tools/reverse_rbf.py src/fpga/output_files/ap_core.rbf dist/Cores/EmDav.WolfUnit+/bitstream.rbf_r`
 
 Simulation and test harnesses are in `sim/` (Verilator).
 

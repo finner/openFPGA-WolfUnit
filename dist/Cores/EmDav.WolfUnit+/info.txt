@@ -1,7 +1,8 @@
-Midway Wolf Unit arcade core for Analogue Pocket
+Wolf Unit+ for Analogue Pocket
 Version 0.1.0 (2026-12-04)
 
 Games: Ultimate Mortal Kombat 3 (rev 1.2),
+Ultimate Mortal Kombat 3 Plus (Beta 2),
 Mortal Kombat 3 (rev 2.1),
 Mortal Kombat Trilogy (USA).
 

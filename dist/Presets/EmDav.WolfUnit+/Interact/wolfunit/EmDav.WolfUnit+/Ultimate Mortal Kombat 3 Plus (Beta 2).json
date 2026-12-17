@@ -1,0 +1,279 @@
+{
+    "interact": {
+        "magic": "APF_VER_1",
+        "variables": [
+            {
+                "name": "Reset Game",
+                "id": 1,
+                "type": "action",
+                "enabled": true,
+                "address": "0x20000000",
+                "value": 1,
+                "writeonly": true
+            },
+            {
+                "name": "Service Menu",
+                "id": 2,
+                "type": "check",
+                "enabled": true,
+                "address": "0x20000004",
+                "persist": false,
+                "defaultval": 0,
+                "value": 1,
+                "value_off": 0
+            },
+            {
+                "name": "Service Credit",
+                "id": 3,
+                "type": "action",
+                "enabled": true,
+                "address": "0x20000008",
+                "value": 1,
+                "writeonly": true
+            },
+            {
+                "name": "Screen Shape",
+                "id": 4,
+                "type": "list",
+                "enabled": true,
+                "address": "0x20000010",
+                "persist": true,
+                "defaultval": 0,
+                "options": [
+                    {
+                        "value": 0,
+                        "name": "Arcade 4:3"
+                    },
+                    {
+                        "value": 1,
+                        "name": "Integer 4x5"
+                    },
+                    {
+                        "value": 2,
+                        "name": "Square Pixels"
+                    }
+                ]
+            },
+            {
+                "name": "Pause in Menu",
+                "id": 5,
+                "type": "check",
+                "enabled": true,
+                "address": "0x20000014",
+                "persist": true,
+                "defaultval": 1,
+                "value": 1,
+                "value_off": 0
+            },
+            {
+                "name": "Violence",
+                "id": 256,
+                "type": "list",
+                "enabled": true,
+                "address": "0x20000020",
+                "persist": true,
+                "defaultval": 0,
+                "options": [
+                    {
+                        "value": "0x0000",
+                        "name": "On"
+                    },
+                    {
+                        "value": "0x8000",
+                        "name": "Off"
+                    }
+                ]
+            },
+            {
+                "name": "Blood",
+                "id": 257,
+                "type": "list",
+                "enabled": true,
+                "address": "0x20000024",
+                "persist": true,
+                "defaultval": 0,
+                "options": [
+                    {
+                        "value": "0x0000",
+                        "name": "On"
+                    },
+                    {
+                        "value": "0x4000",
+                        "name": "Off"
+                    }
+                ]
+            },
+            {
+                "name": "Attract Sound",
+                "id": 258,
+                "type": "list",
+                "enabled": true,
+                "address": "0x20000028",
+                "persist": true,
+                "defaultval": 0,
+                "options": [
+                    {
+                        "value": "0x0000",
+                        "name": "On"
+                    },
+                    {
+                        "value": "0x1000",
+                        "name": "Off"
+                    }
+                ]
+            },
+            {
+                "name": "Coinage",
+                "id": 259,
+                "type": "list",
+                "enabled": true,
+                "address": "0x2000002C",
+                "persist": true,
+                "defaultval": 0,
+                "options": [
+                    {
+                        "value": "0x0000",
+                        "name": "USA-1"
+                    },
+                    {
+                        "value": "0x0040",
+                        "name": "USA-2"
+                    },
+                    {
+                        "value": "0x0020",
+                        "name": "USA-3"
+                    },
+                    {
+                        "value": "0x0060",
+                        "name": "USA-4"
+                    },
+                    {
+                        "value": "0x0010",
+                        "name": "USA-ECA"
+                    },
+                    {
+                        "value": "0x0070",
+                        "name": "USA-Free Play"
+                    },
+                    {
+                        "value": "0x0008",
+                        "name": "German-1"
+                    },
+                    {
+                        "value": "0x0048",
+                        "name": "German-2"
+                    },
+                    {
+                        "value": "0x0028",
+                        "name": "German-3"
+                    },
+                    {
+                        "value": "0x0068",
+                        "name": "German-4"
+                    },
+                    {
+                        "value": "0x0078",
+                        "name": "German-Free Play"
+                    },
+                    {
+                        "value": "0x0004",
+                        "name": "French-1"
+                    },
+                    {
+                        "value": "0x0044",
+                        "name": "French-2"
+                    },
+                    {
+                        "value": "0x0024",
+                        "name": "French-3"
+                    },
+                    {
+                        "value": "0x0064",
+                        "name": "French-4"
+                    },
+                    {
+                        "value": "0x0074",
+                        "name": "French-Free Play"
+                    }
+                ]
+            },
+            {
+                "name": "Coinage Source",
+                "id": 260,
+                "type": "list",
+                "enabled": true,
+                "address": "0x20000030",
+                "persist": true,
+                "defaultval": 0,
+                "options": [
+                    {
+                        "value": "0x0000",
+                        "name": "CMOS"
+                    },
+                    {
+                        "value": "0x0080",
+                        "name": "Dipswitch"
+                    }
+                ]
+            },
+            {
+                "name": "Counters",
+                "id": 261,
+                "type": "list",
+                "enabled": true,
+                "address": "0x20000034",
+                "persist": true,
+                "defaultval": 0,
+                "options": [
+                    {
+                        "value": "0x0000",
+                        "name": "Two"
+                    },
+                    {
+                        "value": "0x0002",
+                        "name": "One"
+                    }
+                ]
+            },
+            {
+                "name": "Bill Validator",
+                "id": 262,
+                "type": "list",
+                "enabled": true,
+                "address": "0x20000038",
+                "persist": true,
+                "defaultval": 0,
+                "options": [
+                    {
+                        "value": "0x0000",
+                        "name": "Off"
+                    },
+                    {
+                        "value": "0x0400",
+                        "name": "On"
+                    }
+                ]
+            },
+            {
+                "name": "Test Switch (DIP)",
+                "id": 263,
+                "type": "list",
+                "enabled": true,
+                "address": "0x2000003C",
+                "persist": true,
+                "defaultval": 0,
+                "options": [
+                    {
+                        "value": "0x0000",
+                        "name": "Off"
+                    },
+                    {
+                        "value": "0x0001",
+                        "name": "On"
+                    }
+                ]
+            }
+        ],
+        "messages": []
+    }
+}

@@ -57,7 +57,7 @@ the `.mra` recipes are in `Assets/wolfunit/common/` and
 `Assets/wolfunit/common/rom_builder/` after you unzip:
 
 - Ultimate Mortal Kombat 3 (rev 1.2) from `umk3.zip`
-- Ultimate Mortal Kombat 3 Plus (Beta 2) from `umk3pb2.zip` and `umk3.zip`
+- Ultimate Mortal Kombat 3 Plus (Beta 2) from `umk3pb2.zip` and `umk3.zip`, saved as `Ultimate Mortal Kombat 3 Plus (Beta 2).rom`
 - Mortal Kombat 3 (rev 2.1) from `mk3.zip`
 - Mortal Kombat Trilogy (USA) from the converted `mk3trlgy.zip`
 
